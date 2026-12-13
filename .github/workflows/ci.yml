@@ -4,6 +4,7 @@ on: push
 
 jobs:
   check:
-  runs-on: ubuntu-latest
-  steps:
-    - run: uv run ruff format check .
+    runs-on: ubuntu-latest
+    steps:
+      - run: uv sync --locked
+      - run: uv run ruff format --check .
