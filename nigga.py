@@ -4,6 +4,7 @@ import asyncio
 async def temp():
     def test_df():
         return "A"
+
     return await asyncio.to_thread(test_df)
 
 
