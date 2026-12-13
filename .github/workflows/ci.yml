@@ -6,4 +6,5 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - run: uv run ruff format check .
+      - run: uv sync --locked
+      - run: uv run ruff format --check .
